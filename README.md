@@ -20,7 +20,7 @@ The dashboard allows users to:
 The project includes an interactive web dashboard that can be hosted using GitHub Pages.
 
 **Live dashboard:**  
-https://alimallaith.github.io/judy/
+https://debate-judge.github.io/judy/
 
 ## Repository Structure
 
